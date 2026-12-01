@@ -1,10 +1,10 @@
 **Semantic–Temporal Detection of Coordinated Inauthentic Behavior in Indonesian MBG Policy Discourse**
 Code and annotation data for the paper submitted to **IEEE TENCON 2026**.
 
-> I. Hafidz, C. Auriel, I. Hidayana, and N. A. Rakhmawati, “Adaptive Semantic Thresholding for CIB Detection Under Embedding Anisotropy: A Case Study of Indonesia’s MBG Program,” in Proc. IEEE TENCON, 2026
+> I. Hafidz, C. Auriel, I. Hidayana, and N. A. Rakhmawati, “Adaptive Semantic Thresholding for CIB Detection Under Embedding Anisotropy: A Case Study of Indonesia’s MBG Program,” submission for SNAM Social Network Analysis and Mining, Submission ID: db81d959-cd3d-4ba9-a81f-35f1aad9cb43
 
 
-Irmasari Hafidz, Celine Auriel, and Nur Aini Rakhmawati, Department of Information Systems, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia (e-mail: irma@its.ac.id; 5026221004@student.its.ac.id; nuraini@its.ac.id).
+Irmasari Hafidz, Celine Auriel, and Nur Aini Rakhmawati, Department of Information Systems, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia (e-mail: irma@its.ac.id; celineauriel@gmail.com; nuraini@its.ac.id).
 
 Irma Hidayana, Department of Population Health, School of Health Science, Hofstra University, New York, USA (e-mail: Irma.hidayana@hofstra.edu).
 
@@ -82,13 +82,14 @@ To reconstruct the full corpus, use the Twitter/X API v2 with the tweet IDs in t
 ## Citation
 If you use this code or dataset, please cite: (if accepted)
 
-```bibtex
-@inproceedings{hafidz2026cib,
-  title     = {Semantic--Temporal Detection of Coordinated Inauthentic Behavior
-               in Indonesian MBG Policy Discourse},
-  author    = {[Hafidz, I., Auriel, C., Hidayana, I., Rakhmawati, N.A.]},
-  booktitle = {Proceedings of IEEE TENCON 2026},
+```@article{hafidz2026cib,
+  title     = {Adaptive Semantic Thresholding for {CIB} Detection Under Embedding
+               Anisotropy: A Case Study of {Indonesia's} {MBG} Program},
+  author    = {Hafidz, Irmasari and Auriel, Celine and Rakhmawati, Nur Aini and Hidayana, Irma},
+  journal   = {Social Network Analysis and Mining},
+  publisher = {Springer},
   year      = {2026},
+  note      = {Submitted}
 }
 ```
 
