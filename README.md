@@ -1,5 +1,5 @@
 **Semantic–Temporal Detection of Coordinated Inauthentic Behavior in Indonesian MBG Policy Discourse**
-Code and annotation data for the paper submitted to **IEEE TENCON 2026**.
+Code and annotation data for the paper submitted to **Springer Nature: SNAM Social Network Analysis and Mining**.
 
 > I. Hafidz, C. Auriel, I. Hidayana, and N. A. Rakhmawati, “Adaptive Semantic Thresholding for CIB Detection Under Embedding Anisotropy: A Case Study of Indonesia’s MBG Program,” submission for SNAM Social Network Analysis and Mining, Submission ID: db81d959-cd3d-4ba9-a81f-35f1aad9cb43
 
